@@ -1,4 +1,4 @@
-# PHP & MySQL
+# PHP & MySQL & API 
 
 This repository contains a **simple legacy-style overview** of the PHP & MySQL environment.
 
